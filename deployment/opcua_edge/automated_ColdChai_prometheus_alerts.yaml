@@ -90,3 +90,10 @@ groups:
       - alert: "AmmoniaCascadeChillerMahalanobisExcursionHigh"
         expr: "automated_Cold_nh3_co2_cascade_evap_mahalanobis_score > 3.5"
         for: "15s"
+        labels:
+          severity: "warning"
+          subsystem: "AmmoniaCascadeChiller"
+        annotations:
+          summary: "AmmoniaCascadeChiller anomaly score exceeded 3.5 sigma"
+          description: "Metric suction_superheat_k drifted from baseline 2.85 (tol 0.04)."
+      - alert: "AmmoniaCascadeChillerSafetyInterlockLatched"
