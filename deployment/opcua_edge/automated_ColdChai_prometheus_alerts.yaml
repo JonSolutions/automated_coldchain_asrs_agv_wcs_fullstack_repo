@@ -98,3 +98,12 @@ groups:
           description: "Metric suction_superheat_k drifted from baseline 2.85 (tol 0.04)."
       - alert: "AmmoniaCascadeChillerSafetyInterlockLatched"
         expr: "automated_Cold_nh3_co2_cascade_evap_interlock_latched == 1"
+        for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "AmmoniaCascadeChiller"
+        annotations:
+          summary: "CRITICAL: AmmoniaCascadeChiller safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on nh3_co2_cascade_evap."
+  - name: "automated_ColdChain_asrs_agv_wcs_high_speed_airlock_door_rules"
+    interval: "5s"
