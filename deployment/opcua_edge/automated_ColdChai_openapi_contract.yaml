@@ -240,3 +240,6 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/GoodsToPersonStationResponse"
+    post:
+      operationId: "ingestGoodsToPersonStationFrame"
+      summary: "Ingest high-rate sensor frame for GoodsToPersonStation"
