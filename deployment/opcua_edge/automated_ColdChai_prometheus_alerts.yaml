@@ -109,3 +109,4 @@ groups:
     interval: "5s"
     rules:
       - record: "facility:high_speed_airlock_door_infiltration_latent_kw:mean5m"
+        expr: "avg_over_time(automated_Cold_high_speed_airlock_door_infiltration_latent_kw[5m])"
