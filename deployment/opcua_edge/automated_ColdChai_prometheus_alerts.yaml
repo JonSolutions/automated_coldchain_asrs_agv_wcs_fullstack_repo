@@ -107,3 +107,5 @@ groups:
           description: "Immediate closed-loop damping actuated on nh3_co2_cascade_evap."
   - name: "automated_ColdChain_asrs_agv_wcs_high_speed_airlock_door_rules"
     interval: "5s"
+    rules:
+      - record: "facility:high_speed_airlock_door_infiltration_latent_kw:mean5m"
