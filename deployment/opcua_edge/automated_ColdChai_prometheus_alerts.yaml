@@ -112,3 +112,4 @@ groups:
         expr: "avg_over_time(automated_Cold_high_speed_airlock_door_infiltration_latent_kw[5m])"
         labels:
           subsystem: "VestibuleDehumidifier"
+          standard: "FEM-9851-ASRS-GDP-COLDCHAIN-2026"
