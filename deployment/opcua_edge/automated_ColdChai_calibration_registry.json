@@ -285,3 +285,13 @@
         0.88,
         0.82,
         0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 12,
+      "subsystem_slug": "agv_inductive_opportunity",
+      "subsystem_class": "FloorChargingPad",
+      "primary_metric": "fleet_availability_pct",
+      "secondary_metric": "cell_temp_minus25c_ohm",
+      "nominal_setpoint": 96.4,
