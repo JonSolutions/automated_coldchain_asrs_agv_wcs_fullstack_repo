@@ -125,3 +125,7 @@ groups:
       - alert: "VestibuleDehumidifierSafetyInterlockLatched"
         expr: "automated_Cold_high_speed_airlock_door_interlock_latched == 1"
         for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "VestibuleDehumidifier"
+        annotations:
