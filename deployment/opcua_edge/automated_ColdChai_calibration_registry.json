@@ -264,3 +264,24 @@
         0.76
       ],
       "redundant_voter_quorum": "2_OF_3_BYZANTINE"
+    },
+    {
+      "subsystem_index": 11,
+      "subsystem_slug": "slotting_affinity_abc",
+      "subsystem_class": "VelocityClassOptimizer",
+      "primary_metric": "honeycombing_void_pct",
+      "secondary_metric": "dual_command_saving_pct",
+      "nominal_setpoint": 24.8,
+      "tolerance_band": 0.3,
+      "governing_law": "SevenSegmentSCurveJerk",
+      "governing_equation": "x(t) = x_0 + v_0*t + 0.5*a_0*t^2 + (1/6)*J_max*t^3",
+      "law_coefficient": 1.85,
+      "kalman_process_noise_q": 0.012,
+      "kalman_measurement_noise_r": 0.306,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
