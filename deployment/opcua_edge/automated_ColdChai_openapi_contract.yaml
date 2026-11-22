@@ -360,3 +360,7 @@ paths:
   /subsystems/slotting_affinity_abc/telemetry:
     get:
       operationId: "getVelocityClassOptimizerTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for VelocityClassOptimizer"
+      parameters:
+        - name: "facility_node_id"
+          in: "query"
