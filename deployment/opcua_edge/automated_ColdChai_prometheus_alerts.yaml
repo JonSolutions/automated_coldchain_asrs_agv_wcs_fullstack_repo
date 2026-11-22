@@ -183,3 +183,5 @@ groups:
         annotations:
           summary: "CRITICAL: GoodsToPersonStation safety interlock tripped"
           description: "Immediate closed-loop damping actuated on pick_to_light_ergo."
+  - name: "automated_ColdChain_asrs_agv_wcs_conveyor_divert_sorter_rules"
+    interval: "5s"
