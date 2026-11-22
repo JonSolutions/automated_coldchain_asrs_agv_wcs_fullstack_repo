@@ -154,3 +154,6 @@ groups:
         labels:
           severity: "critical"
           subsystem: "DeepLaneShuttleCarrier"
+        annotations:
+          summary: "CRITICAL: DeepLaneShuttleCarrier safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on shuttle_mother_baby."
