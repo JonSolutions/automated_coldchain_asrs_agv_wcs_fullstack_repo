@@ -275,3 +275,12 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SlidingShoeSorterLoopResponse"
+    post:
+      operationId: "ingestSlidingShoeSorterLoopFrame"
+      summary: "Ingest high-rate sensor frame for SlidingShoeSorterLoop"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SlidingShoeSorterLoopFrameRequest"
