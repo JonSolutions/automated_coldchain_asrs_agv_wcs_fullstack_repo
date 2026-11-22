@@ -179,3 +179,6 @@ groups:
         for: "1s"
         labels:
           severity: "critical"
+          subsystem: "GoodsToPersonStation"
+        annotations:
+          summary: "CRITICAL: GoodsToPersonStation safety interlock tripped"
