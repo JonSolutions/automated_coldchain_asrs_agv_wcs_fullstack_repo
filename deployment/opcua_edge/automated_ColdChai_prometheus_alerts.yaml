@@ -135,3 +135,7 @@ groups:
     interval: "5s"
     rules:
       - record: "facility:shuttle_mother_baby_supercap_soc_volts:mean5m"
+        expr: "avg_over_time(automated_Cold_shuttle_mother_baby_supercap_soc_volts[5m])"
+        labels:
+          subsystem: "DeepLaneShuttleCarrier"
+          standard: "FEM-9851-ASRS-GDP-COLDCHAIN-2026"
