@@ -157,3 +157,11 @@ groups:
         annotations:
           summary: "CRITICAL: DeepLaneShuttleCarrier safety interlock tripped"
           description: "Immediate closed-loop damping actuated on shuttle_mother_baby."
+  - name: "automated_ColdChain_asrs_agv_wcs_pick_to_light_ergo_rules"
+    interval: "5s"
+    rules:
+      - record: "facility:pick_to_light_ergo_lines_picked_per_hour:mean5m"
+        expr: "avg_over_time(automated_Cold_pick_to_light_ergo_lines_picked_per_hour[5m])"
+        labels:
+          subsystem: "GoodsToPersonStation"
+          standard: "FEM-9851-ASRS-GDP-COLDCHAIN-2026"
