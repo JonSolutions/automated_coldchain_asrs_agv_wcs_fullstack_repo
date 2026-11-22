@@ -295,3 +295,18 @@
       "primary_metric": "fleet_availability_pct",
       "secondary_metric": "cell_temp_minus25c_ohm",
       "nominal_setpoint": 96.4,
+      "tolerance_band": 0.2,
+      "governing_law": "ColdDoorPsychrometricLoad",
+      "governing_equation": "Q_inf = 0.221 * A_door * (h_inf - h_cold) * rho_cold * (1 - rho_",
+      "law_coefficient": 14.2,
+      "kalman_process_noise_q": 0.008,
+      "kalman_measurement_noise_r": 0.204,
+      "mahalanobis_warning_sigma": 3.0,
+      "mahalanobis_scram_sigma": 6.0,
+      "harmonic_rejection_poles": [
+        0.94,
+        0.88,
+        0.82,
+        0.76
+      ],
+      "redundant_voter_quorum": "2_OF_3_BYZANTINE"
