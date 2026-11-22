@@ -300,3 +300,7 @@ paths:
         - name: "window_size"
           in: "query"
           required: false
+          schema:
+            type: "integer"
+            default: 64
+      responses:
