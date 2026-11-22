@@ -168,3 +168,5 @@ groups:
       - alert: "GoodsToPersonStationMahalanobisExcursionHigh"
         expr: "automated_Cold_pick_to_light_ergo_mahalanobis_score > 3.5"
         for: "15s"
+        labels:
+          severity: "warning"
