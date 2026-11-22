@@ -182,3 +182,4 @@ groups:
           subsystem: "GoodsToPersonStation"
         annotations:
           summary: "CRITICAL: GoodsToPersonStation safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on pick_to_light_ergo."
