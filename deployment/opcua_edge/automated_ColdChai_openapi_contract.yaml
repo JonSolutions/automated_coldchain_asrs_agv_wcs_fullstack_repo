@@ -256,3 +256,6 @@ paths:
     get:
       operationId: "getSlidingShoeSorterLoopTelemetrySnapshot"
       summary: "Retrieve real-time Kalman state for SlidingShoeSorterLoop"
+      parameters:
+        - name: "facility_node_id"
+          in: "query"
