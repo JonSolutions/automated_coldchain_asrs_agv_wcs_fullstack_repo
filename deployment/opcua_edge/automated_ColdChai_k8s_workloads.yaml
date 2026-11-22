@@ -285,3 +285,10 @@ spec:
             - name: "NOMINAL_TOLERANCE"
               value: "0.06"
             - name: "PRIMARY_METRIC_NAME"
+              value: "recirculation_loop_pct"
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "512Mi"
+            limits:
+              cpu: "2000m"
