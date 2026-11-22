@@ -139,3 +139,4 @@ groups:
         labels:
           subsystem: "DeepLaneShuttleCarrier"
           standard: "FEM-9851-ASRS-GDP-COLDCHAIN-2026"
+      - alert: "DeepLaneShuttleCarrierMahalanobisExcursionHigh"
