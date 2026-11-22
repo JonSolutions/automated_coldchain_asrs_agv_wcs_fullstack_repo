@@ -174,3 +174,6 @@ groups:
         annotations:
           summary: "GoodsToPersonStation anomaly score exceeded 3.5 sigma"
           description: "Metric lines_picked_per_hour drifted from baseline 410.0 (tol 5.5)."
+      - alert: "GoodsToPersonStationSafetyInterlockLatched"
+        expr: "automated_Cold_pick_to_light_ergo_interlock_latched == 1"
+        for: "1s"
