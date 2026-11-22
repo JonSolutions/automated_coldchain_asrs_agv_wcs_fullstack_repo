@@ -188,3 +188,5 @@ groups:
     rules:
       - record: "facility:conveyor_divert_sorter_recirculation_loop_pct:mean5m"
         expr: "avg_over_time(automated_Cold_conveyor_divert_sorter_recirculation_loop_pct[5m])"
+        labels:
+          subsystem: "SlidingShoeSorterLoop"
