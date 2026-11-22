@@ -277,3 +277,11 @@ spec:
       containers:
         - name: "conveyor-divert-sorter-worker"
           image: "registry.local/automated_ColdCh/conveyor-divert-sorter-worker:2026.4"
+          ports:
+            - containerPort: 8108
+          env:
+            - name: "NOMINAL_SETPOINT"
+              value: "2.4"
+            - name: "NOMINAL_TOLERANCE"
+              value: "0.06"
+            - name: "PRIMARY_METRIC_NAME"
