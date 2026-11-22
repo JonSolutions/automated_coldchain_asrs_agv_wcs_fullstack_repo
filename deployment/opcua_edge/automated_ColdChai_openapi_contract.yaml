@@ -291,3 +291,11 @@ paths:
     get:
       operationId: "getLaserContourGateScannerTelemetrySnapshot"
       summary: "Retrieve real-time Kalman state for LaserContourGateScanner"
+      parameters:
+        - name: "facility_node_id"
+          in: "query"
+          required: true
+          schema:
+            type: "string"
+        - name: "window_size"
+          in: "query"
