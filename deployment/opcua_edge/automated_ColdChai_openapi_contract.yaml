@@ -255,3 +255,4 @@ paths:
   /subsystems/conveyor_divert_sorter/telemetry:
     get:
       operationId: "getSlidingShoeSorterLoopTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for SlidingShoeSorterLoop"
