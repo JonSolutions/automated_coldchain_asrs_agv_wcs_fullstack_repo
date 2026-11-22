@@ -354,3 +354,9 @@ paths:
           application/json:
             schema:
               $ref: "#/components/schemas/ActiveFrontEndInverterFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
+  /subsystems/slotting_affinity_abc/telemetry:
+    get:
+      operationId: "getVelocityClassOptimizerTelemetrySnapshot"
