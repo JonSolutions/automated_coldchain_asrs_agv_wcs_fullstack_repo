@@ -348,3 +348,9 @@ paths:
     post:
       operationId: "ingestActiveFrontEndInverterFrame"
       summary: "Ingest high-rate sensor frame for ActiveFrontEndInverter"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ActiveFrontEndInverterFrameRequest"
