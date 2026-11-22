@@ -304,3 +304,14 @@ paths:
             type: "integer"
             default: 64
       responses:
+        "200":
+          description: "Deterministic state vector for LaserContourGateScanner"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LaserContourGateScannerResponse"
+    post:
+      operationId: "ingestLaserContourGateScannerFrame"
+      summary: "Ingest high-rate sensor frame for LaserContourGateScanner"
+      requestBody:
+        required: true
