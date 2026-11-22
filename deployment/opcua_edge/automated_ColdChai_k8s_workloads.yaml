@@ -236,3 +236,4 @@ spec:
     metadata:
       labels:
         app: "pick-to-light-ergo-worker"
+        subsystem: "GoodsToPersonStation"
