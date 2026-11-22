@@ -347,3 +347,4 @@ paths:
                 $ref: "#/components/schemas/ActiveFrontEndInverterResponse"
     post:
       operationId: "ingestActiveFrontEndInverterFrame"
+      summary: "Ingest high-rate sensor frame for ActiveFrontEndInverter"
