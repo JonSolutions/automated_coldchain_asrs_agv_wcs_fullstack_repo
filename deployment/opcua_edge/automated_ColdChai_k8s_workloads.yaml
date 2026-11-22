@@ -237,3 +237,19 @@ spec:
       labels:
         app: "pick-to-light-ergo-worker"
         subsystem: "GoodsToPersonStation"
+    spec:
+      containers:
+        - name: "pick-to-light-ergo-worker"
+          image: "registry.local/automated_ColdCh/pick-to-light-ergo-worker:2026.4"
+          ports:
+            - containerPort: 8107
+          env:
+            - name: "NOMINAL_SETPOINT"
+              value: "410.0"
+            - name: "NOMINAL_TOLERANCE"
+              value: "5.5"
+            - name: "PRIMARY_METRIC_NAME"
+              value: "lines_picked_per_hour"
+          resources:
+            requests:
+              cpu: "500m"
