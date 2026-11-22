@@ -254,3 +254,26 @@ spec:
             requests:
               cpu: "500m"
               memory: "512Mi"
+            limits:
+              cpu: "2000m"
+              memory: "2048Mi"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: "conveyor-divert-sorter-worker"
+  namespace: "automated-ColdChain-asrs-agv-wcs-prod"
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: "conveyor-divert-sorter-worker"
+  template:
+    metadata:
+      labels:
+        app: "conveyor-divert-sorter-worker"
+        subsystem: "SlidingShoeSorterLoop"
+    spec:
+      containers:
+        - name: "conveyor-divert-sorter-worker"
+          image: "registry.local/automated_ColdCh/conveyor-divert-sorter-worker:2026.4"
