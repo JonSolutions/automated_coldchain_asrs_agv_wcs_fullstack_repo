@@ -252,3 +252,6 @@ paths:
       responses:
         "202":
           description: "Frame accepted into EKF solver pipeline"
+  /subsystems/conveyor_divert_sorter/telemetry:
+    get:
+      operationId: "getSlidingShoeSorterLoopTelemetrySnapshot"
