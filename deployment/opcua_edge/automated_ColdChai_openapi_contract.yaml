@@ -260,3 +260,5 @@ paths:
         - name: "facility_node_id"
           in: "query"
           required: true
+          schema:
+            type: "string"
