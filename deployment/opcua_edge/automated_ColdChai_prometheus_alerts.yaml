@@ -177,3 +177,5 @@ groups:
       - alert: "GoodsToPersonStationSafetyInterlockLatched"
         expr: "automated_Cold_pick_to_light_ergo_interlock_latched == 1"
         for: "1s"
+        labels:
+          severity: "critical"
