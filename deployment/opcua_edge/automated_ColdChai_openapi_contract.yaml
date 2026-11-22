@@ -315,3 +315,22 @@ paths:
       summary: "Ingest high-rate sensor frame for LaserContourGateScanner"
       requestBody:
         required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LaserContourGateScannerFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
+  /subsystems/regenerative_hoist_vfd/telemetry:
+    get:
+      operationId: "getActiveFrontEndInverterTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for ActiveFrontEndInverter"
+      parameters:
+        - name: "facility_node_id"
+          in: "query"
+          required: true
+          schema:
+            type: "string"
+        - name: "window_size"
+          in: "query"
