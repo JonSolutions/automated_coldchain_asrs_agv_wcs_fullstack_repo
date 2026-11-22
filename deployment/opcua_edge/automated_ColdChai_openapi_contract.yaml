@@ -262,3 +262,16 @@ paths:
           required: true
           schema:
             type: "string"
+        - name: "window_size"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            default: 64
+      responses:
+        "200":
+          description: "Deterministic state vector for SlidingShoeSorterLoop"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SlidingShoeSorterLoopResponse"
