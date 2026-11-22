@@ -243,3 +243,12 @@ paths:
     post:
       operationId: "ingestGoodsToPersonStationFrame"
       summary: "Ingest high-rate sensor frame for GoodsToPersonStation"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GoodsToPersonStationFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
