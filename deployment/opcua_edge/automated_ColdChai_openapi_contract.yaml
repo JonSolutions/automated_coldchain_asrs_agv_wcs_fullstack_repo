@@ -284,3 +284,9 @@ paths:
           application/json:
             schema:
               $ref: "#/components/schemas/SlidingShoeSorterLoopFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
+  /subsystems/pallet_profilometer/telemetry:
+    get:
+      operationId: "getLaserContourGateScannerTelemetrySnapshot"
