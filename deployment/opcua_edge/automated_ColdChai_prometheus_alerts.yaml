@@ -129,3 +129,9 @@ groups:
           severity: "critical"
           subsystem: "VestibuleDehumidifier"
         annotations:
+          summary: "CRITICAL: VestibuleDehumidifier safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on high_speed_airlock_door."
+  - name: "automated_ColdChain_asrs_agv_wcs_shuttle_mother_baby_rules"
+    interval: "5s"
+    rules:
+      - record: "facility:shuttle_mother_baby_supercap_soc_volts:mean5m"
