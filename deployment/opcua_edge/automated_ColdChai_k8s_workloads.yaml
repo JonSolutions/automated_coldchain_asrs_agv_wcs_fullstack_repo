@@ -188,3 +188,39 @@ spec:
 ---
 apiVersion: apps/v1
 kind: Deployment
+metadata:
+  name: "shuttle-mother-baby-worker"
+  namespace: "automated-ColdChain-asrs-agv-wcs-prod"
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: "shuttle-mother-baby-worker"
+  template:
+    metadata:
+      labels:
+        app: "shuttle-mother-baby-worker"
+        subsystem: "DeepLaneShuttleCarrier"
+    spec:
+      containers:
+        - name: "shuttle-mother-baby-worker"
+          image: "registry.local/automated_ColdCh/shuttle-mother-baby-worker:2026.4"
+          ports:
+            - containerPort: 8106
+          env:
+            - name: "NOMINAL_SETPOINT"
+              value: "46.5"
+            - name: "NOMINAL_TOLERANCE"
+              value: "0.4"
+            - name: "PRIMARY_METRIC_NAME"
+              value: "supercap_soc_volts"
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "512Mi"
+            limits:
+              cpu: "2000m"
+              memory: "2048Mi"
+---
+apiVersion: apps/v1
+kind: Deployment
