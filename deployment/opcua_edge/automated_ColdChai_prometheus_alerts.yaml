@@ -170,3 +170,4 @@ groups:
         for: "15s"
         labels:
           severity: "warning"
+          subsystem: "GoodsToPersonStation"
