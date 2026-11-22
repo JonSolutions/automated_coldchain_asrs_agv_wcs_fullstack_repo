@@ -290,3 +290,4 @@ paths:
   /subsystems/pallet_profilometer/telemetry:
     get:
       operationId: "getLaserContourGateScannerTelemetrySnapshot"
+      summary: "Retrieve real-time Kalman state for LaserContourGateScanner"
