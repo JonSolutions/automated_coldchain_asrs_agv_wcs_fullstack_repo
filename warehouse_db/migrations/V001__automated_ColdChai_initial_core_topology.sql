@@ -30,3 +30,4 @@ CREATE INDEX IF NOT EXISTS ix_s_curve_stacker_crane_r1_station_ts
     (station_code, captured_epoch_ms DESC);
 
 CREATE INDEX IF NOT EXISTS ix_s_curve_stacker_crane_r1_breaker
+    ON automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1
