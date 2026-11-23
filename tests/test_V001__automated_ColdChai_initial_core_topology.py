@@ -5,3 +5,5 @@
     post:
       operationId: "ingestFloorChargingPadFrame"
       summary: "Ingest high-rate sensor frame for FloorChargingPad"
+      requestBody:
+        required: true
