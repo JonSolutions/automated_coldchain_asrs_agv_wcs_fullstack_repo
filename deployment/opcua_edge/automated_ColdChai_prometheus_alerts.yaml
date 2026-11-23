@@ -214,3 +214,5 @@ groups:
     rules:
       - record: "facility:pallet_profilometer_overhang_deflection_mm:mean5m"
         expr: "avg_over_time(automated_Cold_pallet_profilometer_overhang_deflection_mm[5m])"
+        labels:
+          subsystem: "LaserContourGateScanner"
