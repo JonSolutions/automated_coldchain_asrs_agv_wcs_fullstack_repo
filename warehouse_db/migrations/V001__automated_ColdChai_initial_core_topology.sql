@@ -23,3 +23,7 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 
     recorded_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT ck_s_curve_stacker_crane_r1_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_s_curve_stacker_crane_r1_z CHECK (normalized_z_score >= 0.0)
+);
+
+CREATE INDEX IF NOT EXISTS ix_s_curve_stacker_crane_r1_station_ts
+    ON automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1
