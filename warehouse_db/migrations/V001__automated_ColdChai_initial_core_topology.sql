@@ -64,3 +64,6 @@ END;
 $$ LANGUAGE plpgsql;
 
 DROP TRIGGER IF EXISTS tg_s_curve_stacker_crane_r1
+    ON automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1;
+CREATE TRIGGER tg_s_curve_stacker_crane_r1
+    BEFORE INSERT OR UPDATE
