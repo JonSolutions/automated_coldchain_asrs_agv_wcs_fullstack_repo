@@ -31,3 +31,21 @@ CREATE INDEX IF NOT EXISTS ix_s_curve_stacker_crane_r1_station_ts
 
 CREATE INDEX IF NOT EXISTS ix_s_curve_stacker_crane_r1_breaker
     ON automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1
+    (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
+
+CREATE OR REPLACE VIEW
+    automated_ColdCh_rollup.vw_s_curve_stacker_crane_r1_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(jerk_limited_cycle_sec) AS avg_jerk_limited_cycle_sec,
+    STDDEV_POP(jerk_limited_cycle_sec) AS sd_jerk_limited_cycle_sec,
+    AVG(mast_sway_amplitude_mm) AS avg_mast_sway_amplitude_mm,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1
+GROUP BY station_code, operating_mode;
+
+CREATE OR REPLACE FUNCTION
