@@ -24,3 +24,6 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
     CONSTRAINT ck_pallet_profilometer_r5_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_pallet_profilometer_r5_z CHECK (normalized_z_score >= 0.0)
 );
+
+CREATE INDEX IF NOT EXISTS ix_pallet_profilometer_r5_station_ts
+    ON automated_ColdCh_domain.tbl_pallet_profilometer_r5
