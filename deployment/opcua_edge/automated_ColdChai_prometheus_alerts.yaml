@@ -227,3 +227,10 @@ groups:
           summary: "LaserContourGateScanner anomaly score exceeded 3.5 sigma"
           description: "Metric overhang_deflection_mm drifted from baseline 6.5 (tol 0.12)."
       - alert: "LaserContourGateScannerSafetyInterlockLatched"
+        expr: "automated_Cold_pallet_profilometer_interlock_latched == 1"
+        for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "LaserContourGateScanner"
+        annotations:
+          summary: "CRITICAL: LaserContourGateScanner safety interlock tripped"
