@@ -201,3 +201,10 @@ groups:
           summary: "SlidingShoeSorterLoop anomaly score exceeded 3.5 sigma"
           description: "Metric recirculation_loop_pct drifted from baseline 2.4 (tol 0.06)."
       - alert: "SlidingShoeSorterLoopSafetyInterlockLatched"
+        expr: "automated_Cold_conveyor_divert_sorter_interlock_latched == 1"
+        for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "SlidingShoeSorterLoop"
+        annotations:
+          summary: "CRITICAL: SlidingShoeSorterLoop safety interlock tripped"
