@@ -431,3 +431,5 @@ components:
   schemas:
     TwinMastStackerCraneFrameRequest:
       type: "object"
+      required:
+        - "facility_node_id"
