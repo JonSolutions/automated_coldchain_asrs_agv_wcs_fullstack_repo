@@ -1,0 +1,2 @@
+-- [Central European Intralogistics Robotics & Cold-Storage WCS Engineering]
+-- Architecture Paradigm: EVENT_DRIVEN_ACTOR_ORCHESTRATOR
