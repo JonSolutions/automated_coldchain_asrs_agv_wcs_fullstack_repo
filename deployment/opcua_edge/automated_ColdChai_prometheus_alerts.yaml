@@ -235,3 +235,4 @@ groups:
         annotations:
           summary: "CRITICAL: LaserContourGateScanner safety interlock tripped"
           description: "Immediate closed-loop damping actuated on pallet_profilometer."
+  - name: "automated_ColdChain_asrs_agv_wcs_regenerative_hoist_vfd_rules"
