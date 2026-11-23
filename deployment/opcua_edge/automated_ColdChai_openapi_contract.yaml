@@ -424,3 +424,10 @@ paths:
           application/json:
             schema:
               $ref: "#/components/schemas/FloorChargingPadFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
+components:
+  schemas:
+    TwinMastStackerCraneFrameRequest:
+      type: "object"
