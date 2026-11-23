@@ -208,3 +208,5 @@ groups:
           subsystem: "SlidingShoeSorterLoop"
         annotations:
           summary: "CRITICAL: SlidingShoeSorterLoop safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on conveyor_divert_sorter."
+  - name: "automated_ColdChain_asrs_agv_wcs_pallet_profilometer_rules"
