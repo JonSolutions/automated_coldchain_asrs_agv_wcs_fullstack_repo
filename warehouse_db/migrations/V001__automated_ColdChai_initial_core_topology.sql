@@ -52,3 +52,4 @@ CREATE OR REPLACE FUNCTION
     automated_ColdCh_domain.fn_guard_s_curve_stacker_crane_r1()
 RETURNS TRIGGER AS $$
 DECLARE
+    v_rel_err DOUBLE PRECISION;
