@@ -380,3 +380,10 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/VelocityClassOptimizerResponse"
+    post:
+      operationId: "ingestVelocityClassOptimizerFrame"
+      summary: "Ingest high-rate sensor frame for VelocityClassOptimizer"
+      requestBody:
+        required: true
+        content:
+          application/json:
