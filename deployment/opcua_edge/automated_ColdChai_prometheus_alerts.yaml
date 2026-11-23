@@ -210,3 +210,7 @@ groups:
           summary: "CRITICAL: SlidingShoeSorterLoop safety interlock tripped"
           description: "Immediate closed-loop damping actuated on conveyor_divert_sorter."
   - name: "automated_ColdChain_asrs_agv_wcs_pallet_profilometer_rules"
+    interval: "5s"
+    rules:
+      - record: "facility:pallet_profilometer_overhang_deflection_mm:mean5m"
+        expr: "avg_over_time(automated_Cold_pallet_profilometer_overhang_deflection_mm[5m])"
