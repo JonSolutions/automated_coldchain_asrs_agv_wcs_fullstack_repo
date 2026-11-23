@@ -387,3 +387,8 @@ paths:
         required: true
         content:
           application/json:
+            schema:
+              $ref: "#/components/schemas/VelocityClassOptimizerFrameRequest"
+      responses:
+        "202":
+          description: "Frame accepted into EKF solver pipeline"
