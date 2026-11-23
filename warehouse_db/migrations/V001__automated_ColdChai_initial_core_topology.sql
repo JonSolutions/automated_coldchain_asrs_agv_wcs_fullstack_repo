@@ -53,3 +53,14 @@ CREATE OR REPLACE FUNCTION
 RETURNS TRIGGER AS $$
 DECLARE
     v_rel_err DOUBLE PRECISION;
+BEGIN
+    v_rel_err := ABS(NEW.jerk_limited_cycle_sec - (28.4)) / GREATEST(ABS(28.4), 1e-6);
+    IF v_rel_err > 63.000000 THEN
+        NEW.trip_breaker_engaged := TRUE;
+        NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
+    END IF;
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS tg_s_curve_stacker_crane_r1
