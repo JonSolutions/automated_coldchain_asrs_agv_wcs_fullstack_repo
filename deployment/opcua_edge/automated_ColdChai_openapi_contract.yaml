@@ -365,3 +365,18 @@ paths:
         - name: "facility_node_id"
           in: "query"
           required: true
+          schema:
+            type: "string"
+        - name: "window_size"
+          in: "query"
+          required: false
+          schema:
+            type: "integer"
+            default: 64
+      responses:
+        "200":
+          description: "Deterministic state vector for VelocityClassOptimizer"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VelocityClassOptimizerResponse"
