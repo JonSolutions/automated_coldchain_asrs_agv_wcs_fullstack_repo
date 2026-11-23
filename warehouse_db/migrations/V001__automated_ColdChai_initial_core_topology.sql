@@ -49,3 +49,4 @@ FROM automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1
 GROUP BY station_code, operating_mode;
 
 CREATE OR REPLACE FUNCTION
+    automated_ColdCh_domain.fn_guard_s_curve_stacker_crane_r1()
