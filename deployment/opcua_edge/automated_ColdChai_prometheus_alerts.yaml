@@ -234,3 +234,4 @@ groups:
           subsystem: "LaserContourGateScanner"
         annotations:
           summary: "CRITICAL: LaserContourGateScanner safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on pallet_profilometer."
