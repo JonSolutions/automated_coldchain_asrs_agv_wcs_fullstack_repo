@@ -24,3 +24,4 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_high_speed_airlock_door_r
     CONSTRAINT ck_high_speed_airlock_door_r3_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_high_speed_airlock_door_r3_z CHECK (normalized_z_score >= 0.0)
 );
+
