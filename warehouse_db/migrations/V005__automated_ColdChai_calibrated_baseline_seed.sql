@@ -27,3 +27,6 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
 
 CREATE INDEX IF NOT EXISTS ix_pallet_profilometer_r5_station_ts
     ON automated_ColdCh_domain.tbl_pallet_profilometer_r5
+    (station_code, captured_epoch_ms DESC);
+
+CREATE INDEX IF NOT EXISTS ix_pallet_profilometer_r5_breaker
