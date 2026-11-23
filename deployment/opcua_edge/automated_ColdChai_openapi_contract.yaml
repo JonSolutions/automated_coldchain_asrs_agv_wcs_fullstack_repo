@@ -411,3 +411,7 @@ paths:
       responses:
         "200":
           description: "Deterministic state vector for FloorChargingPad"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/FloorChargingPadResponse"
