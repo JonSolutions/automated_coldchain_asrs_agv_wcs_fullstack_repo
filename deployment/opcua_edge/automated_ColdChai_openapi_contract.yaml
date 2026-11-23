@@ -433,3 +433,6 @@ components:
       type: "object"
       required:
         - "facility_node_id"
+        - "timestamp_ms"
+        - "jerk_limited_cycle_sec"
+        - "mast_sway_amplitude_mm"
