@@ -2,3 +2,6 @@
             application/json:
               schema:
                 $ref: "#/components/schemas/FloorChargingPadResponse"
+    post:
+      operationId: "ingestFloorChargingPadFrame"
+      summary: "Ingest high-rate sensor frame for FloorChargingPad"
