@@ -458,3 +458,5 @@ components:
           type: "number"
         mahalanobis_distance:
           type: "number"
+        tolerance_band:
+          type: "number"
