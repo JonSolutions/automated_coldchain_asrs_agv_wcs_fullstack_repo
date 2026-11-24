@@ -269,3 +269,5 @@ groups:
         labels:
           subsystem: "VelocityClassOptimizer"
           standard: "FEM-9851-ASRS-GDP-COLDCHAIN-2026"
+      - alert: "VelocityClassOptimizerMahalanobisExcursionHigh"
+        expr: "automated_Cold_slotting_affinity_abc_mahalanobis_score > 3.5"
