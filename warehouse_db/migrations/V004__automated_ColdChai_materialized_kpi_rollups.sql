@@ -3,3 +3,6 @@
 -- Standard: FEM-9851-ASRS-GDP-COLDCHAIN-2026 | Revision 04
 
 BEGIN TRANSACTION;
+
+CREATE SCHEMA IF NOT EXISTS automated_ColdCh_domain;
+CREATE SCHEMA IF NOT EXISTS automated_ColdCh_rollup;
