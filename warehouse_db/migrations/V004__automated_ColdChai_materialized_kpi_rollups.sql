@@ -51,3 +51,4 @@ GROUP BY station_code, operating_mode;
 CREATE OR REPLACE FUNCTION
     automated_ColdCh_domain.fn_guard_pick_to_light_ergo_r4()
 RETURNS TRIGGER AS $$
+DECLARE
