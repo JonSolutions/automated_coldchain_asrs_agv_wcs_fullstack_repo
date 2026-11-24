@@ -70,3 +70,4 @@ CREATE TRIGGER tg_s_curve_stacker_crane_r1
     ON automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1
     FOR EACH ROW
     EXECUTE FUNCTION
+        automated_ColdCh_domain.fn_guard_s_curve_stacker_crane_r1();
