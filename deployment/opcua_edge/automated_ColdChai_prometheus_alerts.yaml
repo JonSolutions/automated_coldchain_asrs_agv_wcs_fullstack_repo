@@ -303,3 +303,7 @@ groups:
           subsystem: "FloorChargingPad"
         annotations:
           summary: "FloorChargingPad anomaly score exceeded 3.5 sigma"
+          description: "Metric fleet_availability_pct drifted from baseline 96.4 (tol 0.2)."
+      - alert: "FloorChargingPadSafetyInterlockLatched"
+        expr: "automated_Cold_agv_inductive_opportunity_interlock_latched == 1"
+        for: "1s"
