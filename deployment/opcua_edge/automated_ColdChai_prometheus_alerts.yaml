@@ -253,3 +253,4 @@ groups:
           summary: "ActiveFrontEndInverter anomaly score exceeded 3.5 sigma"
           description: "Metric recuperated_energy_kwh drifted from baseline 685.0 (tol 3.5)."
       - alert: "ActiveFrontEndInverterSafetyInterlockLatched"
+        expr: "automated_Cold_regenerative_hoist_vfd_interlock_latched == 1"
