@@ -478,3 +478,22 @@ components:
         conflict_tree_expansions:
           type: "number"
           default: 1.04
+        makespan_optimality_gap:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    TimeExpandedVertexGraphResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
+          default: 0.01
+        regime:
+          type: "string"
