@@ -497,3 +497,5 @@ components:
           default: 0.01
         regime:
           type: "string"
+    BiologicsColdPalletFrameRequest:
+      type: "object"
