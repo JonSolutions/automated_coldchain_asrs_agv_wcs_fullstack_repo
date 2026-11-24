@@ -499,3 +499,12 @@ components:
           type: "string"
     BiologicsColdPalletFrameRequest:
       type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "remaining_shelf_life_hrs"
+        - "mean_kinetic_temp_c"
+      properties:
+        facility_node_id:
+          type: "string"
+        timestamp_ms:
