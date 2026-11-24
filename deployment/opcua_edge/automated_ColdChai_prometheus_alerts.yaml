@@ -284,3 +284,8 @@ groups:
         labels:
           severity: "critical"
           subsystem: "VelocityClassOptimizer"
+        annotations:
+          summary: "CRITICAL: VelocityClassOptimizer safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on slotting_affinity_abc."
+  - name: "automated_ColdChain_asrs_agv_wcs_agv_inductive_opportunity_rules"
+    interval: "5s"
