@@ -24,3 +24,4 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     CONSTRAINT ck_pick_to_light_ergo_r4_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_pick_to_light_ergo_r4_z CHECK (normalized_z_score >= 0.0)
 );
+
