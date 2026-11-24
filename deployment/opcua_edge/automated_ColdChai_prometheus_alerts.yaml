@@ -265,3 +265,7 @@ groups:
     interval: "5s"
     rules:
       - record: "facility:slotting_affinity_abc_honeycombing_void_pct:mean5m"
+        expr: "avg_over_time(automated_Cold_slotting_affinity_abc_honeycombing_void_pct[5m])"
+        labels:
+          subsystem: "VelocityClassOptimizer"
+          standard: "FEM-9851-ASRS-GDP-COLDCHAIN-2026"
