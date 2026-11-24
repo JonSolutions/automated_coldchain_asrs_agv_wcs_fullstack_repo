@@ -468,3 +468,5 @@ components:
       required:
         - "facility_node_id"
         - "timestamp_ms"
+        - "conflict_tree_expansions"
+        - "makespan_optimality_gap"
