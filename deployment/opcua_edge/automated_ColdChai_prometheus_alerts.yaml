@@ -289,3 +289,8 @@ groups:
           description: "Immediate closed-loop damping actuated on slotting_affinity_abc."
   - name: "automated_ColdChain_asrs_agv_wcs_agv_inductive_opportunity_rules"
     interval: "5s"
+    rules:
+      - record: "facility:agv_inductive_opportunity_fleet_availability_pct:mean5m"
+        expr: "avg_over_time(automated_Cold_agv_inductive_opportunity_fleet_availability_pct[5m])"
+        labels:
+          subsystem: "FloorChargingPad"
