@@ -32,3 +32,18 @@ CREATE INDEX IF NOT EXISTS ix_pick_to_light_ergo_r4_station_ts
 CREATE INDEX IF NOT EXISTS ix_pick_to_light_ergo_r4_breaker
     ON automated_ColdCh_domain.tbl_pick_to_light_ergo_r4
     (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
+
+CREATE OR REPLACE VIEW
+    automated_ColdCh_rollup.vw_pick_to_light_ergo_r4_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(lines_picked_per_hour) AS avg_lines_picked_per_hour,
+    STDDEV_POP(lines_picked_per_hour) AS sd_lines_picked_per_hour,
+    AVG(ocra_ergonomic_index) AS avg_ocra_ergonomic_index,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM automated_ColdCh_domain.tbl_pick_to_light_ergo_r4
+GROUP BY station_code, operating_mode;
