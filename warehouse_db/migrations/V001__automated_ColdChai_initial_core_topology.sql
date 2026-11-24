@@ -90,3 +90,7 @@ INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
     28.583933, 6.281807, 0.183933,
     0.5255, FALSE, 'sha256:automate_s_curve__r1_002'
 );
+INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    jerk_limited_cycle_sec, mast_sway_amplitude_mm, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
