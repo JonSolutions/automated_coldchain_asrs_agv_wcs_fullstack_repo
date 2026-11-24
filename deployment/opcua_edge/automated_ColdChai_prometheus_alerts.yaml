@@ -307,3 +307,7 @@ groups:
       - alert: "FloorChargingPadSafetyInterlockLatched"
         expr: "automated_Cold_agv_inductive_opportunity_interlock_latched == 1"
         for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "FloorChargingPad"
+        annotations:
