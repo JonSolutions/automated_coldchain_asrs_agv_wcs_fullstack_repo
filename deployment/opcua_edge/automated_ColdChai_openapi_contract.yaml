@@ -465,3 +465,6 @@ components:
           type: "string"
     TimeExpandedVertexGraphFrameRequest:
       type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
