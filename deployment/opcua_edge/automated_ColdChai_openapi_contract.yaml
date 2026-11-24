@@ -446,3 +446,15 @@ components:
           default: 28.4
         mast_sway_amplitude_mm:
           type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    TwinMastStackerCraneResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
+        mahalanobis_distance:
+          type: "number"
