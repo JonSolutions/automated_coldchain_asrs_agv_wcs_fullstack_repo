@@ -98,3 +98,12 @@ INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
     'STN-TWINMA-R1-003', 1763600100600, 'REDUNDANT_VOTING',
     28.47621, 6.271342, 0.07621,
     0.2177, FALSE, 'sha256:automate_s_curve__r1_003'
+);
+INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    jerk_limited_cycle_sec, mast_sway_amplitude_mm, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TWINMA-R1-004', 1763600100800, 'BOUNDARY_GUARD',
+    28.341864, 6.259086, -0.058136,
+    0.1661, FALSE, 'sha256:automate_s_curve__r1_004'
