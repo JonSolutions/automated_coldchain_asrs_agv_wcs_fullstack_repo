@@ -254,3 +254,14 @@ groups:
           description: "Metric recuperated_energy_kwh drifted from baseline 685.0 (tol 3.5)."
       - alert: "ActiveFrontEndInverterSafetyInterlockLatched"
         expr: "automated_Cold_regenerative_hoist_vfd_interlock_latched == 1"
+        for: "1s"
+        labels:
+          severity: "critical"
+          subsystem: "ActiveFrontEndInverter"
+        annotations:
+          summary: "CRITICAL: ActiveFrontEndInverter safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on regenerative_hoist_vfd."
+  - name: "automated_ColdChain_asrs_agv_wcs_slotting_affinity_abc_rules"
+    interval: "5s"
+    rules:
+      - record: "facility:slotting_affinity_abc_honeycombing_void_pct:mean5m"
