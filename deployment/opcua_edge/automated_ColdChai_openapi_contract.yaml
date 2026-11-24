@@ -460,3 +460,4 @@ components:
           type: "number"
         tolerance_band:
           type: "number"
+          default: 0.35
