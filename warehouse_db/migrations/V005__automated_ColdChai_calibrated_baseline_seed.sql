@@ -30,3 +30,8 @@ CREATE INDEX IF NOT EXISTS ix_pallet_profilometer_r5_station_ts
     (station_code, captured_epoch_ms DESC);
 
 CREATE INDEX IF NOT EXISTS ix_pallet_profilometer_r5_breaker
+    ON automated_ColdCh_domain.tbl_pallet_profilometer_r5
+    (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
+
+CREATE OR REPLACE VIEW
