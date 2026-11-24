@@ -470,3 +470,6 @@ components:
         - "timestamp_ms"
         - "conflict_tree_expansions"
         - "makespan_optimality_gap"
+      properties:
+        facility_node_id:
+          type: "string"
