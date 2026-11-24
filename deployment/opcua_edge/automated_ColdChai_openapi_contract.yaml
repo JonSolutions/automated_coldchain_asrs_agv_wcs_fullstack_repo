@@ -477,3 +477,4 @@ components:
           type: "integer"
         conflict_tree_expansions:
           type: "number"
+          default: 1.04
