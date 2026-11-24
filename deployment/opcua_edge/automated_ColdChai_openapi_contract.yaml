@@ -464,3 +464,4 @@ components:
         regime:
           type: "string"
     TimeExpandedVertexGraphFrameRequest:
+      type: "object"
