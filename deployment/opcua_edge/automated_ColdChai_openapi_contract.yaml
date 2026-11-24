@@ -436,3 +436,13 @@ components:
         - "timestamp_ms"
         - "jerk_limited_cycle_sec"
         - "mast_sway_amplitude_mm"
+      properties:
+        facility_node_id:
+          type: "string"
+        timestamp_ms:
+          type: "integer"
+        jerk_limited_cycle_sec:
+          type: "number"
+          default: 28.4
+        mast_sway_amplitude_mm:
+          type: "number"
