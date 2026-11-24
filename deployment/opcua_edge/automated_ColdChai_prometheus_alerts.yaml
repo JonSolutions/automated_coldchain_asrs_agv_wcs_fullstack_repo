@@ -301,3 +301,5 @@ groups:
         labels:
           severity: "warning"
           subsystem: "FloorChargingPad"
+        annotations:
+          summary: "FloorChargingPad anomaly score exceeded 3.5 sigma"
