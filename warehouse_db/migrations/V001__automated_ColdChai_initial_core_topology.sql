@@ -72,3 +72,11 @@ CREATE TRIGGER tg_s_curve_stacker_crane_r1
     EXECUTE FUNCTION
         automated_ColdCh_domain.fn_guard_s_curve_stacker_crane_r1();
 
+INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    jerk_limited_cycle_sec, mast_sway_amplitude_mm, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TWINMA-R1-001', 1763600100200, 'DYNAMIC_LOAD_STEP',
+    28.627403, 6.288829, 0.227403,
+    0.6497, FALSE, 'sha256:automate_s_curve__r1_001'
