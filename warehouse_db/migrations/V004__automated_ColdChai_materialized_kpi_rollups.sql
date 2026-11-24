@@ -25,3 +25,10 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     CONSTRAINT ck_pick_to_light_ergo_r4_z CHECK (normalized_z_score >= 0.0)
 );
 
+CREATE INDEX IF NOT EXISTS ix_pick_to_light_ergo_r4_station_ts
+    ON automated_ColdCh_domain.tbl_pick_to_light_ergo_r4
+    (station_code, captured_epoch_ms DESC);
+
+CREATE INDEX IF NOT EXISTS ix_pick_to_light_ergo_r4_breaker
+    ON automated_ColdCh_domain.tbl_pick_to_light_ergo_r4
+    (operating_mode, trip_breaker_engaged)
