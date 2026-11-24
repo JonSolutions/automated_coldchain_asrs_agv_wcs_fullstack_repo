@@ -52,3 +52,7 @@ CREATE OR REPLACE FUNCTION
     automated_ColdCh_domain.fn_guard_pick_to_light_ergo_r4()
 RETURNS TRIGGER AS $$
 DECLARE
+    v_rel_err DOUBLE PRECISION;
+BEGIN
+    v_rel_err := ABS(NEW.lines_picked_per_hour - (410.0)) / GREATEST(ABS(410.0), 1e-6);
+    IF v_rel_err > 990.000000 THEN
