@@ -533,3 +533,11 @@ components:
           type: "string"
     AmmoniaCascadeChillerFrameRequest:
       type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "suction_superheat_k"
+        - "cop_carnot_efficiency"
+      properties:
+        facility_node_id:
+          type: "string"
