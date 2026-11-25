@@ -312,3 +312,4 @@ groups:
           subsystem: "FloorChargingPad"
         annotations:
           summary: "CRITICAL: FloorChargingPad safety interlock tripped"
+          description: "Immediate closed-loop damping actuated on agv_inductive_opportunity."
