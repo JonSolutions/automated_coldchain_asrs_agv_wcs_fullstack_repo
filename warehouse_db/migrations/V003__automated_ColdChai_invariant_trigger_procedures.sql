@@ -37,3 +37,12 @@ CREATE INDEX IF NOT EXISTS ix_high_speed_airlock_door_r3_breaker
 CREATE OR REPLACE VIEW
     automated_ColdCh_rollup.vw_high_speed_airlock_door_r3_kpi AS
 SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(infiltration_latent_kw) AS avg_infiltration_latent_kw,
+    STDDEV_POP(infiltration_latent_kw) AS sd_infiltration_latent_kw,
+    AVG(frost_buildup_mm) AS avg_frost_buildup_mm,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM automated_ColdCh_domain.tbl_high_speed_airlock_door_r3
