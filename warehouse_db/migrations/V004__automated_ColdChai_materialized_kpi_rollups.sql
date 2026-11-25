@@ -57,3 +57,4 @@ BEGIN
     v_rel_err := ABS(NEW.lines_picked_per_hour - (410.0)) / GREATEST(ABS(410.0), 1e-6);
     IF v_rel_err > 990.000000 THEN
         NEW.trip_breaker_engaged := TRUE;
+        NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
