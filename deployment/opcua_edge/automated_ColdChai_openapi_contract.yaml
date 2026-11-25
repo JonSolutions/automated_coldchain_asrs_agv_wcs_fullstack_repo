@@ -531,3 +531,5 @@ components:
           default: 0.25
         regime:
           type: "string"
+    AmmoniaCascadeChillerFrameRequest:
+      type: "object"
