@@ -66,3 +66,8 @@ $$ LANGUAGE plpgsql;
 DROP TRIGGER IF EXISTS tg_pallet_profilometer_r5
     ON automated_ColdCh_domain.tbl_pallet_profilometer_r5;
 CREATE TRIGGER tg_pallet_profilometer_r5
+    BEFORE INSERT OR UPDATE
+    ON automated_ColdCh_domain.tbl_pallet_profilometer_r5
+    FOR EACH ROW
+    EXECUTE FUNCTION
+        automated_ColdCh_domain.fn_guard_pallet_profilometer_r5();
