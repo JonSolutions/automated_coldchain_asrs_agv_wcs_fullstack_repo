@@ -69,3 +69,5 @@ CREATE TRIGGER tg_pick_to_light_ergo_r4
     BEFORE INSERT OR UPDATE
     ON automated_ColdCh_domain.tbl_pick_to_light_ergo_r4
     FOR EACH ROW
+    EXECUTE FUNCTION
+        automated_ColdCh_domain.fn_guard_pick_to_light_ergo_r4();
