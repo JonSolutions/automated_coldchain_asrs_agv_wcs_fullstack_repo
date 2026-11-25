@@ -59,3 +59,8 @@ BEGIN
         NEW.trip_breaker_engaged := TRUE;
         NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
     END IF;
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS tg_pallet_profilometer_r5
