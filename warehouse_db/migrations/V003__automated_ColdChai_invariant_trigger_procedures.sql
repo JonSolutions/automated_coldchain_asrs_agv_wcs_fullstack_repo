@@ -34,3 +34,5 @@ CREATE INDEX IF NOT EXISTS ix_high_speed_airlock_door_r3_breaker
     (operating_mode, trip_breaker_engaged)
     WHERE trip_breaker_engaged = TRUE;
 
+CREATE OR REPLACE VIEW
+    automated_ColdCh_rollup.vw_high_speed_airlock_door_r3_kpi AS
