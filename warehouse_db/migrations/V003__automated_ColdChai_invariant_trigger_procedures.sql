@@ -56,3 +56,4 @@ DECLARE
 BEGIN
     v_rel_err := ABS(NEW.infiltration_latent_kw - (1.25)) / GREATEST(ABS(1.25), 1e-6);
     IF v_rel_err > 5.400000 THEN
+        NEW.trip_breaker_engaged := TRUE;
