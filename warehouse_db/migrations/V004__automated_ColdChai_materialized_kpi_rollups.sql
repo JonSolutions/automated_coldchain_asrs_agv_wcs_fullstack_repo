@@ -59,3 +59,11 @@ BEGIN
         NEW.trip_breaker_engaged := TRUE;
         NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
     END IF;
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS tg_pick_to_light_ergo_r4
+    ON automated_ColdCh_domain.tbl_pick_to_light_ergo_r4;
+CREATE TRIGGER tg_pick_to_light_ergo_r4
+    BEFORE INSERT OR UPDATE
