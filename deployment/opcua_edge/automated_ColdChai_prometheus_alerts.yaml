@@ -311,3 +311,4 @@ groups:
           severity: "critical"
           subsystem: "FloorChargingPad"
         annotations:
+          summary: "CRITICAL: FloorChargingPad safety interlock tripped"
