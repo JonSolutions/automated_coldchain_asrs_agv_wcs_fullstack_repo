@@ -46,3 +46,16 @@ SELECT
     MAX(normalized_z_score) AS peak_z_score,
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
 FROM automated_ColdCh_domain.tbl_pallet_profilometer_r5
+GROUP BY station_code, operating_mode;
+
+CREATE OR REPLACE FUNCTION
+    automated_ColdCh_domain.fn_guard_pallet_profilometer_r5()
+RETURNS TRIGGER AS $$
+DECLARE
+    v_rel_err DOUBLE PRECISION;
+BEGIN
+    v_rel_err := ABS(NEW.overhang_deflection_mm - (6.5)) / GREATEST(ABS(6.5), 1e-6);
+    IF v_rel_err > 21.600000 THEN
+        NEW.trip_breaker_engaged := TRUE;
+        NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
+    END IF;
