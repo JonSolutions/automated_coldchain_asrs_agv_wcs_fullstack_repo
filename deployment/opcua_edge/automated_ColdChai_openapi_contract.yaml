@@ -527,3 +527,5 @@ components:
         mahalanobis_distance:
           type: "number"
         tolerance_band:
+          type: "number"
+          default: 0.25
