@@ -33,3 +33,4 @@ CREATE INDEX IF NOT EXISTS ix_high_speed_airlock_door_r3_breaker
     ON automated_ColdCh_domain.tbl_high_speed_airlock_door_r3
     (operating_mode, trip_breaker_engaged)
     WHERE trip_breaker_engaged = TRUE;
+
