@@ -25,3 +25,9 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_high_speed_airlock_door_r
     CONSTRAINT ck_high_speed_airlock_door_r3_z CHECK (normalized_z_score >= 0.0)
 );
 
+CREATE INDEX IF NOT EXISTS ix_high_speed_airlock_door_r3_station_ts
+    ON automated_ColdCh_domain.tbl_high_speed_airlock_door_r3
+    (station_code, captured_epoch_ms DESC);
+
+CREATE INDEX IF NOT EXISTS ix_high_speed_airlock_door_r3_breaker
+    ON automated_ColdCh_domain.tbl_high_speed_airlock_door_r3
