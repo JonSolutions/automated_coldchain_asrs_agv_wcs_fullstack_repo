@@ -67,3 +67,5 @@ DROP TRIGGER IF EXISTS tg_pick_to_light_ergo_r4
     ON automated_ColdCh_domain.tbl_pick_to_light_ergo_r4;
 CREATE TRIGGER tg_pick_to_light_ergo_r4
     BEFORE INSERT OR UPDATE
+    ON automated_ColdCh_domain.tbl_pick_to_light_ergo_r4
+    FOR EACH ROW
