@@ -45,3 +45,4 @@ SELECT
     AVG(center_of_gravity_ecc_pct) AS avg_center_of_gravity_ecc_pct,
     MAX(normalized_z_score) AS peak_z_score,
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM automated_ColdCh_domain.tbl_pallet_profilometer_r5
