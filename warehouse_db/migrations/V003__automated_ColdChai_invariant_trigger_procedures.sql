@@ -58,3 +58,4 @@ BEGIN
     IF v_rel_err > 5.400000 THEN
         NEW.trip_breaker_engaged := TRUE;
         NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
+    END IF;
