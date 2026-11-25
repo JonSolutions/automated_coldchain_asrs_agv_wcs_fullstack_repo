@@ -35,3 +35,13 @@ CREATE INDEX IF NOT EXISTS ix_pallet_profilometer_r5_breaker
     WHERE trip_breaker_engaged = TRUE;
 
 CREATE OR REPLACE VIEW
+    automated_ColdCh_rollup.vw_pallet_profilometer_r5_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(overhang_deflection_mm) AS avg_overhang_deflection_mm,
+    STDDEV_POP(overhang_deflection_mm) AS sd_overhang_deflection_mm,
+    AVG(center_of_gravity_ecc_pct) AS avg_center_of_gravity_ecc_pct,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
