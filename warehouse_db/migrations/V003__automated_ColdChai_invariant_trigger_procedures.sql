@@ -47,3 +47,12 @@ SELECT
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
 FROM automated_ColdCh_domain.tbl_high_speed_airlock_door_r3
 GROUP BY station_code, operating_mode;
+
+CREATE OR REPLACE FUNCTION
+    automated_ColdCh_domain.fn_guard_high_speed_airlock_door_r3()
+RETURNS TRIGGER AS $$
+DECLARE
+    v_rel_err DOUBLE PRECISION;
+BEGIN
+    v_rel_err := ABS(NEW.infiltration_latent_kw - (1.25)) / GREATEST(ABS(1.25), 1e-6);
+    IF v_rel_err > 5.400000 THEN
