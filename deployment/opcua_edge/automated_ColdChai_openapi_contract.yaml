@@ -517,3 +517,10 @@ components:
         harmonic_distortion_ratio:
           type: "number"
           default: 0.02
+    BiologicsColdPalletResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
