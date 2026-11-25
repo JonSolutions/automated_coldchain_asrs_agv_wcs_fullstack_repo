@@ -72,3 +72,11 @@ CREATE TRIGGER tg_pick_to_light_ergo_r4
     EXECUTE FUNCTION
         automated_ColdCh_domain.fn_guard_pick_to_light_ergo_r4();
 
+INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    lines_picked_per_hour, ocra_ergonomic_index, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-GOODST-R4-001', 1763600400200, 'BOUNDARY_GUARD',
+    406.447555, 63.792437, -3.552445,
+    0.6459, FALSE, 'sha256:automate_pick_to__r4_001'
