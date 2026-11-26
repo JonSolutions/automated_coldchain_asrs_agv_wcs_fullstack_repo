@@ -170,3 +170,5 @@ INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
     'STN-TWINMA-R1-011', 1763600102200, 'STEADY_NOMINAL',
     28.620202, 6.25038, 0.220202,
     0.6291, FALSE, 'sha256:automate_s_curve__r1_011'
+);
+INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
