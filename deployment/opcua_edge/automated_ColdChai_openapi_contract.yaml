@@ -603,3 +603,4 @@ components:
       type: "object"
       required:
         - "facility_node_id"
+        - "timestamp_ms"
