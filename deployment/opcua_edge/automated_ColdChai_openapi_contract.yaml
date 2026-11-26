@@ -584,3 +584,4 @@ components:
           type: "number"
         harmonic_distortion_ratio:
           type: "number"
+          default: 0.02
