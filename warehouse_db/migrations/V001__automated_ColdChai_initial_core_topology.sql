@@ -143,3 +143,8 @@ INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
     'STN-TWINMA-R1-008', 1763600101600, 'HARMONIC_MITIGATION',
     28.294303, 6.228753, -0.105697,
     0.302, FALSE, 'sha256:automate_s_curve__r1_008'
+);
+INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    jerk_limited_cycle_sec, mast_sway_amplitude_mm, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
