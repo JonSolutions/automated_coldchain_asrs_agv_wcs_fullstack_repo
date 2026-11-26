@@ -601,3 +601,5 @@ components:
           type: "string"
     DeepLaneShuttleCarrierFrameRequest:
       type: "object"
+      required:
+        - "facility_node_id"
