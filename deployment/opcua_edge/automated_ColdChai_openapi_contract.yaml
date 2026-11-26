@@ -572,3 +572,6 @@ components:
         - "timestamp_ms"
         - "infiltration_latent_kw"
         - "frost_buildup_mm"
+      properties:
+        facility_node_id:
+          type: "string"
