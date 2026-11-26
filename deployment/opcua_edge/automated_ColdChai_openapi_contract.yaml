@@ -604,3 +604,4 @@ components:
       required:
         - "facility_node_id"
         - "timestamp_ms"
+        - "supercap_soc_volts"
