@@ -90,3 +90,7 @@ INSERT INTO automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
     6.493519, 2.985364, -0.006481,
     0.054, FALSE, 'sha256:automate_pallet_p_r5_002'
 );
+INSERT INTO automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
+    station_code, captured_epoch_ms, operating_mode,
+    overhang_deflection_mm, center_of_gravity_ecc_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
