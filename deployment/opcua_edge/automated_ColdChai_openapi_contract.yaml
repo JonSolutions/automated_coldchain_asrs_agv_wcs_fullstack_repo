@@ -611,3 +611,13 @@ components:
           type: "string"
         timestamp_ms:
           type: "integer"
+        supercap_soc_volts:
+          type: "number"
+          default: 46.5
+        double_deep_shuffle_cnt:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    DeepLaneShuttleCarrierResponse:
+      type: "object"
