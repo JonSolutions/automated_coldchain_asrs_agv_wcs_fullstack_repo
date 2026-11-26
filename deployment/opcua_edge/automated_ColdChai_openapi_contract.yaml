@@ -545,3 +545,6 @@ components:
           type: "integer"
         suction_superheat_k:
           type: "number"
+          default: 2.85
+        cop_carnot_efficiency:
+          type: "number"
