@@ -585,3 +585,8 @@ components:
         harmonic_distortion_ratio:
           type: "number"
           default: 0.02
+    VestibuleDehumidifierResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
