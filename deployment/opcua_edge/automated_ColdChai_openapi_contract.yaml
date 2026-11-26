@@ -581,3 +581,4 @@ components:
           type: "number"
           default: 1.25
         frost_buildup_mm:
+          type: "number"
