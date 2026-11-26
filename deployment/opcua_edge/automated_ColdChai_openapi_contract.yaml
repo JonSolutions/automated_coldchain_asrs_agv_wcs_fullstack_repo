@@ -577,3 +577,5 @@ components:
           type: "string"
         timestamp_ms:
           type: "integer"
+        infiltration_latent_kw:
+          type: "number"
