@@ -172,3 +172,10 @@ INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
     0.6291, FALSE, 'sha256:automate_s_curve__r1_011'
 );
 INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    jerk_limited_cycle_sec, mast_sway_amplitude_mm, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TWINMA-R1-012', 1763600102400, 'CALIBRATION_SWEEP',
+    28.614016, 6.262739, 0.214016,
+    0.6115, FALSE, 'sha256:automate_s_curve__r1_012'
