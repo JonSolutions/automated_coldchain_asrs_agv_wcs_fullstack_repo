@@ -565,3 +565,10 @@ components:
           default: 0.04
         regime:
           type: "string"
+    VestibuleDehumidifierFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "infiltration_latent_kw"
+        - "frost_buildup_mm"
