@@ -105,3 +105,5 @@ INSERT INTO automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
 ) VALUES (
     'STN-LASERC-R5-004', 1763600500800, 'HARMONIC_MITIGATION',
+    6.570099, 2.974566, 0.070099,
+    0.5842, FALSE, 'sha256:automate_pallet_p_r5_004'
