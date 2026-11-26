@@ -599,3 +599,5 @@ components:
           default: 0.03
         regime:
           type: "string"
+    DeepLaneShuttleCarrierFrameRequest:
+      type: "object"
