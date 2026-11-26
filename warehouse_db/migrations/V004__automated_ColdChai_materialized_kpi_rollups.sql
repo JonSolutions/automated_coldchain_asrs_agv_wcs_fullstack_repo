@@ -87,3 +87,14 @@ INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
 ) VALUES (
     'STN-GOODST-R4-002', 1763600400400, 'STEADY_NOMINAL',
+    406.84165, 63.721204, -3.15835,
+    0.5742, FALSE, 'sha256:automate_pick_to__r4_002'
+);
+INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    lines_picked_per_hour, ocra_ergonomic_index, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-GOODST-R4-003', 1763600400600, 'CALIBRATION_SWEEP',
+    408.339047, 63.615049, -1.660953,
+    0.302, FALSE, 'sha256:automate_pick_to__r4_003'
