@@ -548,3 +548,5 @@ components:
           default: 2.85
         cop_carnot_efficiency:
           type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
