@@ -621,3 +621,6 @@ components:
           default: 0.02
     DeepLaneShuttleCarrierResponse:
       type: "object"
+      properties:
+        node_id:
+          type: "string"
