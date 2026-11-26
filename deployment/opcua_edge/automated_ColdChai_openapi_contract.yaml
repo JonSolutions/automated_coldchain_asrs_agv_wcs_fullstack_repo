@@ -590,3 +590,12 @@ components:
       properties:
         node_id:
           type: "string"
+        posterior_estimate:
+          type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
+          default: 0.03
+        regime:
+          type: "string"
