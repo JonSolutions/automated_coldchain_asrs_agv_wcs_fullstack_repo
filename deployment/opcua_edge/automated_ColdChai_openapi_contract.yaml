@@ -575,3 +575,5 @@ components:
       properties:
         facility_node_id:
           type: "string"
+        timestamp_ms:
+          type: "integer"
