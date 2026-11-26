@@ -579,3 +579,5 @@ components:
           type: "integer"
         infiltration_latent_kw:
           type: "number"
+          default: 1.25
+        frost_buildup_mm:
