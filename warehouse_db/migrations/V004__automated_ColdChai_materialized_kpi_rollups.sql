@@ -98,3 +98,4 @@ INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     'STN-GOODST-R4-003', 1763600400600, 'CALIBRATION_SWEEP',
     408.339047, 63.615049, -1.660953,
     0.302, FALSE, 'sha256:automate_pick_to__r4_003'
+);
