@@ -660,3 +660,16 @@ components:
           type: "string"
         posterior_estimate:
           type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
+          default: 5.5
+        regime:
+          type: "string"
+    SlidingShoeSorterLoopFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "recirculation_loop_pct"
