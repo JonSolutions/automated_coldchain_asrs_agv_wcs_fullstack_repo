@@ -694,3 +694,4 @@ components:
           type: "string"
         posterior_estimate:
           type: "number"
+        mahalanobis_distance:
