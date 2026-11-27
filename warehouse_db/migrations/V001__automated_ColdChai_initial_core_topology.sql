@@ -213,3 +213,6 @@ INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
 ) VALUES (
     'STN-TWINMA-R1-016', 1763600103200, 'BOUNDARY_GUARD',
+    28.190069, 6.291087, -0.209931,
+    0.5998, FALSE, 'sha256:automate_s_curve__r1_016'
+);
