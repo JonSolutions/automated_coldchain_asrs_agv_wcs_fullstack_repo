@@ -59,3 +59,12 @@ BEGIN
         NEW.trip_breaker_engaged := TRUE;
         NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
     END IF;
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS tg_high_speed_airlock_door_r3
+    ON automated_ColdCh_domain.tbl_high_speed_airlock_door_r3;
+CREATE TRIGGER tg_high_speed_airlock_door_r3
+    BEFORE INSERT OR UPDATE
+    ON automated_ColdCh_domain.tbl_high_speed_airlock_door_r3
