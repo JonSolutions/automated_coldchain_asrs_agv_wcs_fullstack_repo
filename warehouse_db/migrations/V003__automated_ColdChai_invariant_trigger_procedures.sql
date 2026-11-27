@@ -69,3 +69,4 @@ CREATE TRIGGER tg_high_speed_airlock_door_r3
     BEFORE INSERT OR UPDATE
     ON automated_ColdCh_domain.tbl_high_speed_airlock_door_r3
     FOR EACH ROW
+    EXECUTE FUNCTION
