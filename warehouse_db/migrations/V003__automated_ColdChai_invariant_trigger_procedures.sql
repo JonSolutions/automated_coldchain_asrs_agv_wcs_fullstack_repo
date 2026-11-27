@@ -70,3 +70,4 @@ CREATE TRIGGER tg_high_speed_airlock_door_r3
     ON automated_ColdCh_domain.tbl_high_speed_airlock_door_r3
     FOR EACH ROW
     EXECUTE FUNCTION
+        automated_ColdCh_domain.fn_guard_high_speed_airlock_door_r3();
