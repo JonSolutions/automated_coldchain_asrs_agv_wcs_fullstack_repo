@@ -152,3 +152,4 @@ INSERT INTO automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
     'STN-LASERC-R5-009', 1763600501800, 'DYNAMIC_LOAD_STEP',
     6.43543, 2.961661, -0.06457,
     0.5381, FALSE, 'sha256:automate_pallet_p_r5_009'
+);
