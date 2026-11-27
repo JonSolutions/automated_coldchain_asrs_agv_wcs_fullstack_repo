@@ -642,3 +642,21 @@ components:
         - "ocra_ergonomic_index"
       properties:
         facility_node_id:
+          type: "string"
+        timestamp_ms:
+          type: "integer"
+        lines_picked_per_hour:
+          type: "number"
+          default: 410.0
+        ocra_ergonomic_index:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    GoodsToPersonStationResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
