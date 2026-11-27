@@ -626,3 +626,19 @@ components:
           type: "string"
         posterior_estimate:
           type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
+          default: 0.4
+        regime:
+          type: "string"
+    GoodsToPersonStationFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "lines_picked_per_hour"
+        - "ocra_ergonomic_index"
+      properties:
+        facility_node_id:
