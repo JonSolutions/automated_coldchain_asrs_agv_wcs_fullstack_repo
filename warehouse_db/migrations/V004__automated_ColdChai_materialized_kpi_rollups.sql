@@ -116,3 +116,17 @@ INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     'STN-GOODST-R4-005', 1763600401000, 'HARMONIC_MITIGATION',
     412.348727, 63.367873, 2.348727,
     0.427, FALSE, 'sha256:automate_pick_to__r4_005'
+);
+INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    lines_picked_per_hour, ocra_ergonomic_index, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-GOODST-R4-006', 1763600401200, 'REDUNDANT_VOTING',
+    413.460313, 63.265877, 3.460313,
+    0.6291, FALSE, 'sha256:automate_pick_to__r4_006'
+);
+INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    lines_picked_per_hour, ocra_ergonomic_index, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
