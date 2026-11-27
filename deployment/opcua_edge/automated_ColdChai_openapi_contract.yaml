@@ -673,3 +673,4 @@ components:
         - "facility_node_id"
         - "timestamp_ms"
         - "recirculation_loop_pct"
+        - "barcode_no_read_ppm"
