@@ -175,3 +175,7 @@ INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     station_code, captured_epoch_ms, operating_mode,
     lines_picked_per_hour, ocra_ergonomic_index, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-GOODST-R4-012', 1763600402400, 'REDUNDANT_VOTING',
+    406.49944, 63.527781, -3.50056,
+    0.6365, FALSE, 'sha256:automate_pick_to__r4_012'
