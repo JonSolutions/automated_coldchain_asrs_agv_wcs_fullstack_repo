@@ -713,3 +713,5 @@ components:
           type: "string"
         timestamp_ms:
           type: "integer"
+        overhang_deflection_mm:
+          type: "number"
