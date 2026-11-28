@@ -26,3 +26,4 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 
 );
 
 CREATE INDEX IF NOT EXISTS ix_arrhenius_fefo_pallet_r2_station_ts
+    ON automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2
