@@ -24,3 +24,5 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 
     CONSTRAINT ck_arrhenius_fefo_pallet_r2_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_arrhenius_fefo_pallet_r2_z CHECK (normalized_z_score >= 0.0)
 );
+
+CREATE INDEX IF NOT EXISTS ix_arrhenius_fefo_pallet_r2_station_ts
