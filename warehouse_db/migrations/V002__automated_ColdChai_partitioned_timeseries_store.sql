@@ -31,3 +31,4 @@ CREATE INDEX IF NOT EXISTS ix_arrhenius_fefo_pallet_r2_station_ts
 
 CREATE INDEX IF NOT EXISTS ix_arrhenius_fefo_pallet_r2_breaker
     ON automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2
+    (operating_mode, trip_breaker_engaged)
