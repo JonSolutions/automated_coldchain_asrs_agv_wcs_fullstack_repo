@@ -718,3 +718,20 @@ components:
           default: 6.5
         center_of_gravity_ecc_pct:
           type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    LaserContourGateScannerResponse:
+      type: "object"
+      properties:
+        node_id:
+          type: "string"
+        posterior_estimate:
+          type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
+          default: 0.12
+        regime:
+          type: "string"
