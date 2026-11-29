@@ -33,3 +33,15 @@ CREATE INDEX IF NOT EXISTS ix_arrhenius_fefo_pallet_r2_breaker
     ON automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2
     (operating_mode, trip_breaker_engaged)
     WHERE trip_breaker_engaged = TRUE;
+
+CREATE OR REPLACE VIEW
+    automated_ColdCh_rollup.vw_arrhenius_fefo_pallet_r2_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(remaining_shelf_life_hrs) AS avg_remaining_shelf_life_hrs,
+    STDDEV_POP(remaining_shelf_life_hrs) AS sd_remaining_shelf_life_hrs,
+    AVG(mean_kinetic_temp_c) AS avg_mean_kinetic_temp_c,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
