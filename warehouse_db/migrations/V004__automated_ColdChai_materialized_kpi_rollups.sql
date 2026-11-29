@@ -234,3 +234,7 @@ INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     412.818001, 63.693152, 2.818001,
     0.5124, FALSE, 'sha256:automate_pick_to__r4_018'
 );
+INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
+    station_code, captured_epoch_ms, operating_mode,
+    lines_picked_per_hour, ocra_ergonomic_index, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
