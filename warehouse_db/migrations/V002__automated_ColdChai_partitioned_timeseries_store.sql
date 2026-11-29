@@ -63,3 +63,11 @@ BEGIN
 END;
 $$ LANGUAGE plpgsql;
 
+DROP TRIGGER IF EXISTS tg_arrhenius_fefo_pallet_r2
+    ON automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2;
+CREATE TRIGGER tg_arrhenius_fefo_pallet_r2
+    BEFORE INSERT OR UPDATE
+    ON automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2
+    FOR EACH ROW
+    EXECUTE FUNCTION
+        automated_ColdCh_domain.fn_guard_arrhenius_fefo_pallet_r2();
