@@ -233,3 +233,4 @@ INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     'STN-GOODST-R4-018', 1763600403600, 'REDUNDANT_VOTING',
     412.818001, 63.693152, 2.818001,
     0.5124, FALSE, 'sha256:automate_pick_to__r4_018'
+);
