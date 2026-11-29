@@ -278,3 +278,4 @@ INSERT INTO automated_ColdCh_domain.tbl_pick_to_light_ergo_r4 (
     'STN-GOODST-R4-023', 1763600404600, 'HARMONIC_MITIGATION',
     406.899752, 63.190487, -3.100248,
     0.5637, FALSE, 'sha256:automate_pick_to__r4_023'
+);
