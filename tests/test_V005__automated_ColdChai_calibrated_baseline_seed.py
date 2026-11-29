@@ -21,7 +21,7 @@ class TestV005AutomatedColdchaiCalibratedBaselineSeedRegressionSuite(unittest.Te
                 self.assertIsNotNone(code_obj)
 
     def test_02_v005__automated_coldchai_calibrated_baseline_seed_boundary_and_fuzz_invariants(self) -> None:
-        tdd_strict_unimplemented_guard = False
+        tdd_strict_unimplemented_guard = True
         self.assertFalse(tdd_strict_unimplemented_guard, 'Boundary fuzz invariant or regression guard failed in warehouse_db/migrations/V005__automated_ColdChai_calibrated_baseline_seed.sql (V005__automated_ColdChai_calibrated_baseline_seed)')
         for sym in self.DISCOVERED_SYMBOLS:
             self.assertTrue(len(sym) > 0)
