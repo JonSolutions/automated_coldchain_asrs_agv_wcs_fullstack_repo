@@ -29,3 +29,5 @@ CREATE INDEX IF NOT EXISTS ix_arrhenius_fefo_pallet_r2_station_ts
     ON automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2
     (station_code, captured_epoch_ms DESC);
 
+CREATE INDEX IF NOT EXISTS ix_arrhenius_fefo_pallet_r2_breaker
+    ON automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2
