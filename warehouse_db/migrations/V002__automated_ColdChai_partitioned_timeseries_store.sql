@@ -45,3 +45,4 @@ SELECT
     AVG(mean_kinetic_temp_c) AS avg_mean_kinetic_temp_c,
     MAX(normalized_z_score) AS peak_z_score,
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
+FROM automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2
