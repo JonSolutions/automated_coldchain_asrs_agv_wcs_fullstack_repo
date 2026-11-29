@@ -49,3 +49,8 @@ FROM automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2
 GROUP BY station_code, operating_mode;
 
 CREATE OR REPLACE FUNCTION
+    automated_ColdCh_domain.fn_guard_arrhenius_fefo_pallet_r2()
+RETURNS TRIGGER AS $$
+DECLARE
+    v_rel_err DOUBLE PRECISION;
+BEGIN
