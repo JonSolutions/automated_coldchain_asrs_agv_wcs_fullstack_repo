@@ -757,3 +757,6 @@ components:
           default: 0.02
     ActiveFrontEndInverterResponse:
       type: "object"
+      properties:
+        node_id:
+          type: "string"
