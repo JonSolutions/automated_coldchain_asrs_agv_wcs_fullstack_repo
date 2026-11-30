@@ -423,3 +423,24 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
     CONSTRAINT ck_cbs_mapf_agv_grid_r1_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_cbs_mapf_agv_grid_r1_z CHECK (normalized_z_score >= 0.0)
 );
+
+CREATE INDEX IF NOT EXISTS ix_cbs_mapf_agv_grid_r1_station_ts
+    ON automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1
+    (station_code, captured_epoch_ms DESC);
+
+CREATE INDEX IF NOT EXISTS ix_cbs_mapf_agv_grid_r1_breaker
+    ON automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1
+    (operating_mode, trip_breaker_engaged)
+    WHERE trip_breaker_engaged = TRUE;
+
+CREATE OR REPLACE VIEW
+    automated_ColdCh_rollup.vw_cbs_mapf_agv_grid_r1_kpi AS
+SELECT
+    station_code,
+    operating_mode,
+    COUNT(*) AS total_frames,
+    AVG(conflict_tree_expansions) AS avg_conflict_tree_expansions,
+    STDDEV_POP(conflict_tree_expansions) AS sd_conflict_tree_expansions,
+    AVG(makespan_optimality_gap) AS avg_makespan_optimality_gap,
+    MAX(normalized_z_score) AS peak_z_score,
+    SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
