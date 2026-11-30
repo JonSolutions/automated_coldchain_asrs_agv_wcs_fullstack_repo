@@ -448,3 +448,10 @@ FROM automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1
 GROUP BY station_code, operating_mode;
 
 CREATE OR REPLACE FUNCTION
+    automated_ColdCh_domain.fn_guard_cbs_mapf_agv_grid_r1()
+RETURNS TRIGGER AS $$
+DECLARE
+    v_rel_err DOUBLE PRECISION;
+BEGIN
+    v_rel_err := ABS(NEW.conflict_tree_expansions - (1.04)) / GREATEST(ABS(1.04), 1e-6);
+    IF v_rel_err > 1.800000 THEN
