@@ -760,3 +760,5 @@ components:
       properties:
         node_id:
           type: "string"
+        posterior_estimate:
+          type: "number"
