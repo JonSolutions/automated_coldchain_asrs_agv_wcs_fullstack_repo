@@ -781,3 +781,10 @@ components:
           type: "string"
         timestamp_ms:
           type: "integer"
+        honeycombing_void_pct:
+          type: "number"
+          default: 24.8
+        dual_command_saving_pct:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
