@@ -404,3 +404,21 @@ INSERT INTO automated_ColdCh_domain.tbl_s_curve_stacker_crane_r1 (
     'STN-TWINMA-R1-037', 1763600107400, 'DYNAMIC_LOAD_STEP',
     28.18724, 6.240739, -0.21276,
     0.6079, FALSE, 'sha256:automate_s_curve__r1_037'
+);
+
+-- Entity 2: TimeExpandedVertexGraph (EVENT_DRIVEN_ACTOR_ORCHESTRATOR)
+CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
+    entry_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    station_code VARCHAR(56) NOT NULL,
+    captured_epoch_ms BIGINT NOT NULL,
+    operating_mode VARCHAR(40) NOT NULL DEFAULT 'STEADY_NOMINAL',
+    conflict_tree_expansions DOUBLE PRECISION NOT NULL,
+    makespan_optimality_gap DOUBLE PRECISION NOT NULL,
+    estimator_residual DOUBLE PRECISION NOT NULL DEFAULT 0.0,
+    normalized_z_score DOUBLE PRECISION NOT NULL DEFAULT 0.0,
+    trip_breaker_engaged BOOLEAN NOT NULL DEFAULT FALSE,
+    audit_digest_sha256 VARCHAR(96) NOT NULL,
+    attributes_json JSONB NOT NULL DEFAULT '{}'::jsonb,
+    recorded_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT ck_cbs_mapf_agv_grid_r1_ts CHECK (captured_epoch_ms > 0),
+    CONSTRAINT ck_cbs_mapf_agv_grid_r1_z CHECK (normalized_z_score >= 0.0)
