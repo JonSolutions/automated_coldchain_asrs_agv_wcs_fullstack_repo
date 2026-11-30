@@ -422,3 +422,4 @@ CREATE TABLE IF NOT EXISTS automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
     recorded_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT ck_cbs_mapf_agv_grid_r1_ts CHECK (captured_epoch_ms > 0),
     CONSTRAINT ck_cbs_mapf_agv_grid_r1_z CHECK (normalized_z_score >= 0.0)
+);
