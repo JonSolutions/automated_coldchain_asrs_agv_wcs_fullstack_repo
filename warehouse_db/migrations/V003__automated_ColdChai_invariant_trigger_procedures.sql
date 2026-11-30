@@ -125,3 +125,4 @@ INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
     'STN-VESTIB-R3-006', 1763600301200, 'HARMONIC_MITIGATION',
     1.256075, 2.179435, 0.006075,
     0.2025, FALSE, 'sha256:automate_high_spe_r3_006'
+);
