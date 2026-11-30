@@ -445,3 +445,6 @@ SELECT
     MAX(normalized_z_score) AS peak_z_score,
     SUM(CASE WHEN trip_breaker_engaged THEN 1 ELSE 0 END) AS breaker_trips
 FROM automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1
+GROUP BY station_code, operating_mode;
+
+CREATE OR REPLACE FUNCTION
