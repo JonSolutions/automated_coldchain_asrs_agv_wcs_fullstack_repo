@@ -455,3 +455,4 @@ DECLARE
 BEGIN
     v_rel_err := ABS(NEW.conflict_tree_expansions - (1.04)) / GREATEST(ABS(1.04), 1e-6);
     IF v_rel_err > 1.800000 THEN
+        NEW.trip_breaker_engaged := TRUE;
