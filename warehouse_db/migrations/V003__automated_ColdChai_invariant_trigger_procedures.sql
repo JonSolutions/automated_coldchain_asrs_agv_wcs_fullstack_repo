@@ -112,3 +112,16 @@ INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
     station_code, captured_epoch_ms, operating_mode,
     infiltration_latent_kw, frost_buildup_mm, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-VESTIB-R3-005', 1763600301000, 'DYNAMIC_LOAD_STEP',
+    1.244551, 2.182948, -0.005449,
+    0.1816, FALSE, 'sha256:automate_high_spe_r3_005'
+);
+INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    infiltration_latent_kw, frost_buildup_mm, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-VESTIB-R3-006', 1763600301200, 'HARMONIC_MITIGATION',
+    1.256075, 2.179435, 0.006075,
+    0.2025, FALSE, 'sha256:automate_high_spe_r3_006'
