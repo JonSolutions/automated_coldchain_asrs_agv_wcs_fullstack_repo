@@ -762,3 +762,20 @@ components:
           type: "string"
         posterior_estimate:
           type: "number"
+        mahalanobis_distance:
+          type: "number"
+        tolerance_band:
+          type: "number"
+          default: 3.5
+        regime:
+          type: "string"
+    VelocityClassOptimizerFrameRequest:
+      type: "object"
+      required:
+        - "facility_node_id"
+        - "timestamp_ms"
+        - "honeycombing_void_pct"
+        - "dual_command_saving_pct"
+      properties:
+        facility_node_id:
+          type: "string"
