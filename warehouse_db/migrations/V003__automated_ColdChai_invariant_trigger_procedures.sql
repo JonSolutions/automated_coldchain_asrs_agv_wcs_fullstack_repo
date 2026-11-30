@@ -135,3 +135,4 @@ INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
     1.265477, 2.177194, 0.015477,
     0.5159, FALSE, 'sha256:automate_high_spe_r3_007'
 );
+INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
