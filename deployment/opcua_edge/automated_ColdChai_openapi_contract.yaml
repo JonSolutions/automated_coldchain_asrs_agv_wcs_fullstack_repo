@@ -750,3 +750,10 @@ components:
         recuperated_energy_kwh:
           type: "number"
           default: 685.0
+        dc_link_bus_volts:
+          type: "number"
+        harmonic_distortion_ratio:
+          type: "number"
+          default: 0.02
+    ActiveFrontEndInverterResponse:
+      type: "object"
