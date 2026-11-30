@@ -749,3 +749,4 @@ components:
           type: "integer"
         recuperated_energy_kwh:
           type: "number"
+          default: 685.0
