@@ -87,3 +87,10 @@ INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
 ) VALUES (
     'STN-VESTIB-R3-002', 1763600300400, 'BOUNDARY_GUARD',
+    1.233004, 2.19512, -0.016996,
+    0.5665, FALSE, 'sha256:automate_high_spe_r3_002'
+);
+INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    infiltration_latent_kw, frost_buildup_mm, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
