@@ -332,3 +332,4 @@ INSERT INTO automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
     'STN-LASERC-R5-029', 1763600505800, 'REDUNDANT_VOTING',
     6.468991, 2.983453, -0.031009,
     0.2584, FALSE, 'sha256:automate_pallet_p_r5_029'
+);
