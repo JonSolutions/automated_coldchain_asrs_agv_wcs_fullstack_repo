@@ -467,3 +467,4 @@ DROP TRIGGER IF EXISTS tg_cbs_mapf_agv_grid_r1
 CREATE TRIGGER tg_cbs_mapf_agv_grid_r1
     BEFORE INSERT OR UPDATE
     ON automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1
+    FOR EACH ROW
