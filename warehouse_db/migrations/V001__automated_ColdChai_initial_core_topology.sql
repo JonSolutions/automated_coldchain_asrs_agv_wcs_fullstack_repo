@@ -468,3 +468,10 @@ CREATE TRIGGER tg_cbs_mapf_agv_grid_r1
     BEFORE INSERT OR UPDATE
     ON automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1
     FOR EACH ROW
+    EXECUTE FUNCTION
+        automated_ColdCh_domain.fn_guard_cbs_mapf_agv_grid_r1();
+
+INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    conflict_tree_expansions, makespan_optimality_gap, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
