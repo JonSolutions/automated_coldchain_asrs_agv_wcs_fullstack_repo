@@ -341,3 +341,4 @@ INSERT INTO automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
     'STN-LASERC-R5-030', 1763600506000, 'BOUNDARY_GUARD',
     6.433995, 2.987552, -0.066005,
     0.55, FALSE, 'sha256:automate_pallet_p_r5_030'
+);
