@@ -324,3 +324,11 @@ INSERT INTO automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
     6.514819, 2.97802, 0.014819,
     0.1235, FALSE, 'sha256:automate_pallet_p_r5_028'
 );
+INSERT INTO automated_ColdCh_domain.tbl_pallet_profilometer_r5 (
+    station_code, captured_epoch_ms, operating_mode,
+    overhang_deflection_mm, center_of_gravity_ecc_pct, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-LASERC-R5-029', 1763600505800, 'REDUNDANT_VOTING',
+    6.468991, 2.983453, -0.031009,
+    0.2584, FALSE, 'sha256:automate_pallet_p_r5_029'
