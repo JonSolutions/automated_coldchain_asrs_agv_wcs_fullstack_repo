@@ -457,3 +457,9 @@ BEGIN
     IF v_rel_err > 1.800000 THEN
         NEW.trip_breaker_engaged := TRUE;
         NEW.operating_mode := 'PROTECTIVE_TRIP_ACTIVE';
+    END IF;
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS tg_cbs_mapf_agv_grid_r1
