@@ -506,3 +506,13 @@ INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
     'STN-TIMEEX-R1-004', 1763600100800, 'BOUNDARY_GUARD',
     1.038339, 2.155685, -0.001661,
     0.1661, FALSE, 'sha256:automate_cbs_mapf_r1_004'
+);
+INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    conflict_tree_expansions, makespan_optimality_gap, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TIMEEX-R1-005', 1763600101000, 'STEADY_NOMINAL',
+    1.035081, 2.151514, -0.004919,
+    0.4919, FALSE, 'sha256:automate_cbs_mapf_r1_005'
+);
