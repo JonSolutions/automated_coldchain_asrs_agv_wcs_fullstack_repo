@@ -497,3 +497,4 @@ INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
     'STN-TIMEEX-R1-003', 1763600100600, 'REDUNDANT_VOTING',
     1.042177, 2.159906, 0.002177,
     0.2177, FALSE, 'sha256:automate_cbs_mapf_r1_003'
+);
