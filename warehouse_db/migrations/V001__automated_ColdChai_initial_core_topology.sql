@@ -479,3 +479,21 @@ INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
     'STN-TIMEEX-R1-001', 1763600100200, 'DYNAMIC_LOAD_STEP',
     1.046497, 2.165929, 0.006497,
     0.6497, FALSE, 'sha256:automate_cbs_mapf_r1_001'
+);
+INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    conflict_tree_expansions, makespan_optimality_gap, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TIMEEX-R1-002', 1763600100400, 'HARMONIC_MITIGATION',
+    1.045255, 2.16351, 0.005255,
+    0.5255, FALSE, 'sha256:automate_cbs_mapf_r1_002'
+);
+INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    conflict_tree_expansions, makespan_optimality_gap, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TIMEEX-R1-003', 1763600100600, 'REDUNDANT_VOTING',
+    1.042177, 2.159906, 0.002177,
+    0.2177, FALSE, 'sha256:automate_cbs_mapf_r1_003'
