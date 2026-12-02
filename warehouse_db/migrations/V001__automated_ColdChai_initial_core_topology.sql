@@ -516,3 +516,7 @@ INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
     1.035081, 2.151514, -0.004919,
     0.4919, FALSE, 'sha256:automate_cbs_mapf_r1_005'
 );
+INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
+    station_code, captured_epoch_ms, operating_mode,
+    conflict_tree_expansions, makespan_optimality_gap, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
