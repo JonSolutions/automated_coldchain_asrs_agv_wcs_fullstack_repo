@@ -198,3 +198,7 @@ INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
     1.232073, 2.195983, -0.017927,
     0.5976, FALSE, 'sha256:automate_high_spe_r3_014'
 );
+INSERT INTO automated_ColdCh_domain.tbl_high_speed_airlock_door_r3 (
+    station_code, captured_epoch_ms, operating_mode,
+    infiltration_latent_kw, frost_buildup_mm, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
