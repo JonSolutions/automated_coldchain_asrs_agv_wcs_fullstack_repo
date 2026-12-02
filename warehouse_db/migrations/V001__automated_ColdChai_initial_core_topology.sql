@@ -520,3 +520,7 @@ INSERT INTO automated_ColdCh_domain.tbl_cbs_mapf_agv_grid_r1 (
     station_code, captured_epoch_ms, operating_mode,
     conflict_tree_expansions, makespan_optimality_gap, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-TIMEEX-R1-006', 1763600101200, 'CALIBRATION_SWEEP',
+    1.033541, 2.148051, -0.006459,
+    0.6459, FALSE, 'sha256:automate_cbs_mapf_r1_006'
