@@ -193,3 +193,12 @@ INSERT INTO automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 (
     station_code, captured_epoch_ms, operating_mode,
     remaining_shelf_life_hrs, mean_kinetic_temp_c, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-BIOLOG-R2-014', 1763600202800, 'REDUNDANT_VOTING',
+    -21.934522, 5.290436, -0.134522,
+    0.5381, FALSE, 'sha256:automate_arrheniu_r2_014'
+);
+INSERT INTO automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 (
+    station_code, captured_epoch_ms, operating_mode,
+    remaining_shelf_life_hrs, mean_kinetic_temp_c, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
