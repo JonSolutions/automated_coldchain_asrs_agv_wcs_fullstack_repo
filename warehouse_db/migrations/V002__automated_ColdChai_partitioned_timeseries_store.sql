@@ -188,3 +188,4 @@ INSERT INTO automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 (
     'STN-BIOLOG-R2-013', 1763600202600, 'HARMONIC_MITIGATION',
     -21.859553, 5.282345, -0.059553,
     0.2382, FALSE, 'sha256:automate_arrheniu_r2_013'
+);
