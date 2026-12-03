@@ -139,3 +139,43 @@ INSERT INTO automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 (
     station_code, captured_epoch_ms, operating_mode,
     remaining_shelf_life_hrs, mean_kinetic_temp_c, estimator_residual,
     normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-BIOLOG-R2-008', 1763600201600, 'REDUNDANT_VOTING',
+    -21.719707, 5.243695, 0.080293,
+    0.3212, FALSE, 'sha256:automate_arrheniu_r2_008'
+);
+INSERT INTO automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 (
+    station_code, captured_epoch_ms, operating_mode,
+    remaining_shelf_life_hrs, mean_kinetic_temp_c, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-BIOLOG-R2-009', 1763600201800, 'BOUNDARY_GUARD',
+    -21.65396, 5.24637, 0.14604,
+    0.5842, FALSE, 'sha256:automate_arrheniu_r2_009'
+);
+INSERT INTO automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 (
+    station_code, captured_epoch_ms, operating_mode,
+    remaining_shelf_life_hrs, mean_kinetic_temp_c, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-BIOLOG-R2-010', 1763600202000, 'STEADY_NOMINAL',
+    -21.639229, 5.252776, 0.160771,
+    0.6431, FALSE, 'sha256:automate_arrheniu_r2_010'
+);
+INSERT INTO automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 (
+    station_code, captured_epoch_ms, operating_mode,
+    remaining_shelf_life_hrs, mean_kinetic_temp_c, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-BIOLOG-R2-011', 1763600202200, 'CALIBRATION_SWEEP',
+    -21.68066, 5.261902, 0.11934,
+    0.4774, FALSE, 'sha256:automate_arrheniu_r2_011'
+);
+INSERT INTO automated_ColdCh_domain.tbl_arrhenius_fefo_pallet_r2 (
+    station_code, captured_epoch_ms, operating_mode,
+    remaining_shelf_life_hrs, mean_kinetic_temp_c, estimator_residual,
+    normalized_z_score, trip_breaker_engaged, audit_digest_sha256
+) VALUES (
+    'STN-BIOLOG-R2-012', 1763600202400, 'DYNAMIC_LOAD_STEP',
+    -21.76378, 5.272306, 0.03622,
+    0.1449, FALSE, 'sha256:automate_arrheniu_r2_012'
